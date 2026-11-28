@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
   <a href="https://www.npmjs.com/package/usdc-cli"><img src="https://img.shields.io/npm/v/usdc-cli.svg?style=for-the-badge" alt="npm version" /></a>
-  <a href="https://github.com/anypay/usdc-cli/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-00AB55?style=for-the-badge&labelColor=161C24" alt="MIT License" /></a>
-  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%3E%3D12.0.0-00AB55?style=for-the-badge&labelColor=161C24" alt="Node.js" /></a>
+  <a href="https://github.com/anypay/usdc-cli/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-0077C0?style=for-the-badge&labelColor=161616" alt="MIT License" /></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%3E%3D12.0.0-0077C0?style=for-the-badge&labelColor=161616" alt="Node.js" /></a>
 </p>
 
 <p align="center">
@@ -207,6 +207,6 @@ Configure RPC endpoints and private keys via environment variables or a `.env` f
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
